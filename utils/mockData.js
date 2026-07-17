@@ -1,6 +1,6 @@
 // utils/mockData.js
 
-export const GOV_DOCUMENTS = {
+export const ENVIRONMENT_DATA = {
   // DOCUMENT 1: SMART CITY AND INDUSTRIAL ZONE UPGRADE (SO_12_NQ_HDND)
   smart_city_resolution: {
     metadata: {
