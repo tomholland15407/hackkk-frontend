@@ -1,13 +1,14 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   eslint: {
-    // Tắt kiểm tra ESLint khi build để ưu tiên deploy nhanh
+    // Bỏ qua các cảnh báo khắt khe của ESLint khi build trên Vercel để tránh sập
     ignoreDuringBuilds: true,
   },
-  // Nếu có lỗi TypeScript bạn cũng có thể tắt tương tự:
   typescript: {
+    // Bỏ qua các lỗi kiểm tra kiểu tĩnh của TypeScript khi build
     ignoreBuildErrors: true,
   }
 };
 
-module.exports = nextConfig; // hoặc export default nextConfig tùy cấu hình file của bạn
+// Sửa từ "module.exports = nextConfig;" thành:
+export default nextConfig;
